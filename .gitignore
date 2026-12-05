@@ -1,0 +1,6 @@
+# Raw source drop folder (site uses assets/)
+images/
+
+# Unused video clips (not referenced by index.html; kept locally)
+assets/video/IMG_3485.MOV
+assets/video/IMG_3494.MOV
