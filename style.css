@@ -894,16 +894,11 @@ button {
 }
 
 .footer__inner {
-  display: grid;
-  gap: 2rem;
-}
-
-@media (min-width: 768px) {
-  .footer__inner {
-    grid-template-columns: auto 1fr auto;
-    align-items: end;
-    gap: 3rem;
-  }
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
 }
 
 .footer__brand {
@@ -926,20 +921,11 @@ button {
   margin-top: 0.4rem;
 }
 
-.footer__details {
-  display: grid;
-  gap: 0.35rem;
-  font-size: 0.92rem;
-  color: rgba(246, 241, 234, 0.78);
-}
-
-.footer__details a:hover {
-  color: var(--gold);
-}
-
 .footer__copy {
   font-size: 0.82rem;
   color: rgba(246, 241, 234, 0.62);
+  margin-left: auto;
+  text-align: right;
 }
 
 /* ==========================================================================
