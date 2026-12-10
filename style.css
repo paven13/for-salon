@@ -236,6 +236,12 @@ button {
   margin-top: 0.28rem;
 }
 
+.navbar__logo {
+  height: 36px;
+  width: auto;
+  opacity: 0.85;
+}
+
 .navbar__nav {
   display: none;
   align-items: center;
