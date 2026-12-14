@@ -278,7 +278,7 @@ button {
   background-color: var(--text);
 }
 
-@media (min-width: 960px) {
+@media (min-width: 768px) {
   .navbar__nav {
     display: flex;
   }
@@ -1070,8 +1070,7 @@ button {
   font-size: 0.85rem;
 }
 
-.footer__nav a:hover,
-.service-row__title a:hover {
+.footer__nav a:hover {
   color: var(--gold);
 }
 
